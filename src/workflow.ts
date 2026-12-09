@@ -1,11 +1,11 @@
 export const WORKFLOW_STEPS = [
-  '3-view sheet+styleframe',
-  'ComfyUI Flux.1-dev keyframes 1280x704 steps28 CFG3.5 seed417 IPAdapter(sheet).85',
-  'Wan2.2-TI2V-5B 121f 24fps steps20 CFG5 seed417,endframe feeds next',
-  'QC 1/61/121 vs sheet;>5% silhouette or any lock drift=regen',
+  '4-view LOCK sheet+styleframe',
+  'MJ6.1 keyframes --cref sheet --cw100 --sref styleframe --seed4217 --ar16:9',
+  'Kling2.1 I2V 5s1080p24 motion3/10 seed4217,start/end locked,last=next first',
+  'QC f1/60/120 vs sheet:traits exact,silhouette drift<4%,deltaE<5;fail=regen seed+1',
   'Resolve Rec709',
 ];
 
 export function formatWorkflow(steps: string[]): string {
-  return `PIPELINE:${steps.join('>')}.`;
+  return `PIPE:${steps.join('>')}`;
 }

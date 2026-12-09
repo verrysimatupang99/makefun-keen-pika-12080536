@@ -1,6 +1,6 @@
 # Scene-Locked Milo Formula
 
-A 999-character, five-scene AI-animation production formula for *Milo the Orange Cat and the Rain Lantern*: a verbatim cat/lantern lock with measured proportions and palette, a glow-tracked rain-and-hum sound bed, explicit prompt slots, exact ComfyUI/Flux/Wan/Resolve settings, frame-chain handoff, and numeric QC gates.
+A 1,000-character, six-scene AI-animation production formula for *Milo the Orange Cat and the Rain Lantern*: a verbatim cat/lantern lock with measured proportions and palette, scene-by-scene camera and glow slots, exact Midjourney/Kling/Resolve settings, first/last-frame chaining, numeric QC gates, and a continuous rain-and-hum mix whose level tracks the lantern.
 
 [![make.fun · u-keen-pika-30-scene-locked-the-milo-animation-formula-bfa9196d](https://make.fun/badge/u-keen-pika-30-scene-locked-the-milo-animation-formula-bfa9196d.svg)](https://make.fun/bounty/u-keen-pika-30-scene-locked-the-milo-animation-formula-bfa9196d?utm_source=github&utm_medium=readme&utm_campaign=u-keen-pika-30-scene-locked-the-milo-animation-formula-bfa9196d)
 [![rank](https://make.fun/badge/u-keen-pika-30-scene-locked-the-milo-animation-formula-bfa9196d/verrysimatupang99/makefun-keen-pika-12080536/rank.svg)](https://make.fun/bounty/u-keen-pika-30-scene-locked-the-milo-animation-formula-bfa9196d/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-keen-pika-30-scene-locked-the-milo-animation-formula-bfa9196d)

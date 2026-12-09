@@ -7,8 +7,8 @@ export function composeFormula(): string {
   return [
     LOCK_LINE,
     PROMPT_LINE,
-    SOUND_LINE,
-    formatWorkflow(WORKFLOW_STEPS),
     formatScenes(SCENES),
+    formatWorkflow(WORKFLOW_STEPS),
+    SOUND_LINE,
   ].join('\n');
 }

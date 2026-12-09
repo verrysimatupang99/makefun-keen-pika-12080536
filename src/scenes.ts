@@ -5,16 +5,17 @@ type Scene = {
 };
 
 export const SCENES: Scene[] = [
-  { action: 'street:shelters under fish crate', camera: 'wide push', glow: 10 },
-  { action: 'follows glow mirrored in cobbles', camera: 'low track', glow: 25 },
-  { action: 'gust:flame dies,paws shield orb', camera: 'CU', glow: 0 },
+  { action: 'street,shelters under fish crate', camera: 'wide push', glow: 10 },
+  { action: 'follows glow on cobbles', camera: 'low track', glow: 25 },
+  { action: 'gust snuffs flame,paws cup orb', camera: 'CU', glow: 0 },
   { action: 'wick catches,halo gilds rain', camera: 'macro', glow: 70 },
-  { action: 'lantern leads him home', camera: 'crane', glow: 100 },
+  { action: 'carries lantern home', camera: 'side dolly', glow: 90 },
+  { action: 'doorstep,curls in glow', camera: 'crane back', glow: 100 },
 ];
 
 export function formatScenes(scenes: Scene[]): string {
   const slots = scenes
     .map((scene, index) => `${index + 1} ${scene.action}|${scene.camera}|${scene.glow}`)
     .join(';');
-  return `SCENES action|cam|glow%:${slots}.`;
+  return `SCENES LOCK+action|cam|glow%:${slots}`;
 }
